@@ -88,6 +88,7 @@ export function articleSchema(opts: {
   datePublished: string;
   dateModified?: string;
   category: string;
+  image?: string;
 }) {
   return {
     "@context": "https://schema.org",
@@ -98,6 +99,7 @@ export function articleSchema(opts: {
     datePublished: opts.datePublished,
     dateModified: opts.dateModified ?? opts.datePublished,
     articleSection: opts.category,
+    ...(opts.image ? { image: `${SITE.url}${opts.image}` } : {}),
     inLanguage: "en-GB",
     author: founderPerson(),
     publisher: { "@id": ORG_ID },

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ShieldCheck } from "lucide-react";
@@ -32,6 +33,7 @@ export function generateMetadata({
       type: "article",
       publishedTime: article.datePublished,
       modifiedTime: article.dateModified,
+      image: article.image,
     }),
   };
 }
@@ -111,6 +113,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             datePublished: article.datePublished,
             dateModified: article.dateModified,
             category: article.category,
+            image: article.image?.src,
           }),
           faqSchema(article.faqs),
           breadcrumbSchema([
@@ -141,6 +144,17 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
       </div>
 
       <article className="mx-auto max-w-3xl px-4 pb-20 sm:px-6">
+        {article.image ? (
+          <Image
+            src={article.image.src}
+            alt={article.image.alt}
+            width={1200}
+            height={630}
+            priority
+            sizes="(min-width: 768px) 720px, 100vw"
+            className="mb-10 h-auto w-full rounded-2xl"
+          />
+        ) : null}
         {/* Quick answer, inverted pyramid, AEO-first */}
         <div className="card-surface border-sage/30 p-6">
           <p className="text-xs font-semibold uppercase tracking-wider text-sage-deep">

@@ -17,6 +17,7 @@ export function socialMetadata({
   type = "website",
   publishedTime,
   modifiedTime,
+  image,
 }: {
   title: string;
   description: string;
@@ -24,7 +25,12 @@ export function socialMetadata({
   type?: "website" | "article";
   publishedTime?: string;
   modifiedTime?: string;
+  /** 1200x630 share image under /public, with its alt text. */
+  image?: { src: string; alt: string };
 }): Pick<Metadata, "openGraph" | "twitter"> {
+  const images = image
+    ? [{ url: image.src, width: 1200, height: 630, alt: image.alt }]
+    : undefined;
   const shareTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
   return {
     openGraph: {
@@ -33,6 +39,7 @@ export function socialMetadata({
       url: path,
       title: shareTitle,
       description,
+      ...(images ? { images } : {}),
       ...(type === "article"
         ? {
             type: "article" as const,
@@ -42,9 +49,10 @@ export function socialMetadata({
         : { type: "website" as const }),
     },
     twitter: {
-      card: "summary",
+      card: images ? "summary_large_image" : "summary",
       title: shareTitle,
       description,
+      ...(images ? { images } : {}),
     },
   };
 }

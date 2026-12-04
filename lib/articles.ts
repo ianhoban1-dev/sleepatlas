@@ -30,6 +30,8 @@ export interface Article {
   /** YYYY-MM-DD of the last substantive refresh. Shown as "Updated" and output in Article JSON-LD. */
   dateModified?: string;
   readMinutes: number;
+  /** Cover image (1200x630, under /public). Used at the top of the post, as the share image and in Article JSON-LD. */
+  image?: { src: string; alt: string };
   /** One-sentence direct answer, inverted pyramid, AEO-first. */
   quickAnswer: string;
   blocks: ArticleBlock[];
@@ -311,6 +313,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "rotating-rotas",
     "datePublished": "2026-11-23",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/police-shift-patterns.png",
+      "alt": "Rota grid showing police day, night and rest shifts across a week, with sun icons for days and moon icons for nights"
+    },
     "quickAnswer": "Most UK police response teams work a rotating pattern of earlies, lates and nights, followed by rest days. A common example is two earlies, two lates, two nights and four rest days, known as the 2x2x2. Shifts usually run 8 to 10 hours, but every force sets its own rota, and the Police Federation advises no more than four nights in a block.",
     "blocks": [
       {
@@ -4688,6 +4694,10 @@ export const ARTICLES: Article[] = [
     "datePublished": "2026-10-12",
     "dateModified": "2026-11-09",
     "readMinutes": 10,
+    "image": {
+      "src": "/images/resources/is-6-hours-of-sleep-enough.png",
+      "alt": "Clock face with six hours of sleep shaded in sage and a possible extra hour in sand, beside the title Is 6 hours of sleep enough?"
+    },
     "quickAnswer": "No, not night after night, for most adults. HSE says most adults need 7-8 hours of sleep a day. In a well-known 2003 study, two weeks of 6 hours in bed left people as impaired as up to two nights without sleep, and they barely noticed.",
     "blocks": [
       {
@@ -5356,6 +5366,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-10-12",
     "readMinutes": 7,
+    "image": {
+      "src": "/images/resources/best-sleep-mask.png",
+      "alt": "Dark contoured sleep mask blocking out a bright daytime sun, for the guide to the best sleep mask for day sleepers"
+    },
     "quickAnswer": "A sleep mask is the cheapest way to get full darkness for daytime sleep. A 2023 Cardiff University study found people who wore an eye mask for a week showed better learning and alertness than in a week when light reached their eyes. For day sleepers, choose a contoured, total-blackout mask that doesn't press on your eyes.",
     "blocks": [
       {
@@ -6503,6 +6517,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "noise-disturbance-defence",
     "datePublished": "2026-10-08",
     "readMinutes": 7,
+    "image": {
+      "src": "/images/resources/noise-cancelling-for-sleep.png",
+      "alt": "Diagram of a noise wave and its opposite anti-noise wave cancelling out to a flat quiet line"
+    },
     "quickAnswer": "Noise cancelling helps you sleep against steady, low sounds such as traffic hum, but it does little against sudden noises like a dog barking or a neighbour's drill. For daytime sleep after a night shift, the setup that works best for most people is layered: passive blocking (earplugs or sleep buds) plus a steady masking sound.",
     "blocks": [
       {
@@ -7022,6 +7040,10 @@ export const ARTICLES: Article[] = [
     "datePublished": "2026-10-03",
     "dateModified": "2026-11-15",
     "readMinutes": 9,
+    "image": {
+      "src": "/images/resources/loop-earplugs-for-sleeping-review.png",
+      "alt": "Illustration of a Loop Dream ring earplug with its soft ear tip, for a day sleeper's review of Loop earplugs"
+    },
     "quickAnswer": "This Loop earplugs review comes from 40 years of shift work: yes, Loop earplugs work for sleep if you buy Loop Dream. It is rated 27 dB SNR, the highest in Loop's range, and is built for side sleepers. It handles traffic and voices well. For drilling or lawnmowers, add a masking sound.",
     "blocks": [
       {
