@@ -6,12 +6,17 @@ import Reveal from "@/components/Reveal";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import FaqList from "@/components/FaqList";
 import AppCta from "@/components/AppCta";
+import { socialMetadata } from "@/lib/seo";
+
+const TITLE = "The Sleyp app: Free and Plus";
+const DESCRIPTION =
+  "The Sleyp iOS app is coming soon with 22 free library sounds and saved mixes without an account. Sleyp Plus adds AI mix generation and Discovery. The browser version, calculators and resources are free.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/pricing/" },
-  title: "The Sleyp app: Free and Plus",
-  description:
-    "The Sleyp iOS app is coming soon with 22 free library sounds and saved mixes without an account. Sleyp Plus adds AI mix generation and Discovery. The browser version, calculators and resources are free.",
+  title: TITLE,
+  description: DESCRIPTION,
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/pricing/" }),
 };
 
 const FREE = [

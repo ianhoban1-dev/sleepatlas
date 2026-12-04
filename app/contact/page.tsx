@@ -3,14 +3,19 @@ import { Mail } from "lucide-react";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { SITE } from "@/lib/site";
+import { socialMetadata } from "@/lib/seo";
 
 const SUPPORT_EMAIL = "support@getsleyp.com";
 
+const TITLE = "Contact & Support";
+const DESCRIPTION =
+  "Need help with Sleyp, your sound mixes, or Sleyp Plus? Email support@getsleyp.com and we'll get back to you.";
+
 export const metadata: Metadata = {
-  title: "Contact & Support",
-  description:
-    "Need help with Sleyp, your sound mixes, or Sleyp Plus? Email support@getsleyp.com and we'll get back to you.",
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: "/contact/" },
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/contact/" }),
 };
 
 export default function ContactPage() {

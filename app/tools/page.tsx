@@ -13,12 +13,17 @@ import JsonLd from "@/components/JsonLd";
 import Reveal from "@/components/Reveal";
 import { breadcrumbSchema } from "@/lib/schema";
 import { TOOLS } from "@/lib/tools";
+import { socialMetadata } from "@/lib/seo";
+
+const TITLE = "Shift Work Sleep Tools & Rota Calculators";
+const DESCRIPTION =
+  "Free calculators built for shift workers: night shift recovery countdowns, rota flip-flop planning, sleep debt logging, noise calibration and chronotype matching.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/tools/" },
-  title: "Shift Work Sleep Tools & Rota Calculators",
-  description:
-    "Free calculators built for shift workers: night shift recovery countdowns, rota flip-flop planning, sleep debt logging, noise calibration and chronotype matching.",
+  title: TITLE,
+  description: DESCRIPTION,
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/tools/" }),
 };
 
 const icons = [CalendarClock, RefreshCcw, BatteryCharging, Volume2, Compass];

@@ -24,12 +24,17 @@ import {
   webApplicationSchema,
 } from "@/lib/schema";
 import FaqList from "@/components/FaqList";
+import { socialMetadata } from "@/lib/seo";
+
+const TITLE = "Try sounds in your browser";
+const DESCRIPTION =
+  "Mix 13 free sleep sounds in your browser, set a sleep timer that fades out and save the mixes you like. Nothing to download. The Sleyp iOS app is coming soon with 22 free library sounds.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/session/" },
-  title: "Try sounds in your browser",
-  description:
-    "Mix 13 free sleep sounds in your browser, set a sleep timer that fades out and save the mixes you like. Nothing to download. The Sleyp iOS app is coming soon with 22 free library sounds.",
+  title: TITLE,
+  description: DESCRIPTION,
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/session/" }),
 };
 
 const FAQS = [

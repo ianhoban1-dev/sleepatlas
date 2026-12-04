@@ -3,12 +3,17 @@ import JsonLd from "@/components/JsonLd";
 import ShiftJournal from "@/components/ShiftJournal";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import FaqList from "@/components/FaqList";
+import { socialMetadata } from "@/lib/seo";
+
+const TITLE = "Shift Journal & Sleep Debt Trackers";
+const DESCRIPTION =
+  "Log every shift and every sleep in one place. The Sleyp shift journal tracks sleep hours, quality and disturbances across your rota so patterns become visible before fatigue becomes a problem.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/trackers/" },
-  title: "Shift Journal & Sleep Debt Trackers",
-  description:
-    "Log every shift and every sleep in one place. The Sleyp shift journal tracks sleep hours, quality and disturbances across your rota so patterns become visible before fatigue becomes a problem.",
+  title: TITLE,
+  description: DESCRIPTION,
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/trackers/" }),
 };
 
 const FAQS = [

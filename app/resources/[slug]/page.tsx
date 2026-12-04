@@ -6,6 +6,7 @@ import JsonLd from "@/components/JsonLd";
 import { articleSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { ARTICLES, getArticle, type ArticleBlock } from "@/lib/articles";
 import { FOUNDER } from "@/lib/site";
+import { socialMetadata } from "@/lib/seo";
 import FaqList from "@/components/FaqList";
 import RichText from "@/components/RichText";
 
@@ -24,14 +25,14 @@ export function generateMetadata({
     title: article.title,
     description: article.description,
     alternates: { canonical: `/resources/${article.slug}/` },
-    openGraph: {
-      url: `/resources/${article.slug}/`,
+    ...socialMetadata({
       title: article.title,
       description: article.description,
+      path: `/resources/${article.slug}/`,
       type: "article",
       publishedTime: article.datePublished,
-      ...(article.dateModified ? { modifiedTime: article.dateModified } : {}),
-    },
+      modifiedTime: article.dateModified,
+    }),
   };
 }
 

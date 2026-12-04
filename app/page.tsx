@@ -12,12 +12,17 @@ import WaveLines from "@/components/WaveLines";
 import FaqList from "@/components/FaqList";
 import { faqSchema } from "@/lib/schema";
 import { FOUNDER } from "@/lib/site";
+import { socialMetadata } from "@/lib/seo";
+
+const TITLE = "Sleyp | Your Sleep Environment: Personalised Sleep Sounds";
+const DESCRIPTION =
+  "Sleyp is a sleep sound app for people whose sleep is hard-won. Try free sounds in your browser today, with the iOS app coming soon, plus shift-work tools built on forty years of experience.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  title: "Sleyp | Your Sleep Environment: Personalised Sleep Sounds",
-  description:
-    "Sleyp is a sleep sound app for people whose sleep is hard-won. Try free sounds in your browser today, with the iOS app coming soon, plus shift-work tools built on forty years of experience.",
+  title: TITLE,
+  description: DESCRIPTION,
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/" }),
 };
 
 const HOME_FAQS = [

@@ -4,12 +4,17 @@ import JsonLd from "@/components/JsonLd";
 import Reveal from "@/components/Reveal";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import FaqList from "@/components/FaqList";
+import { socialMetadata } from "@/lib/seo";
+
+const TITLE = "The Sleyp Score: How It Works";
+const DESCRIPTION =
+  "The Sleyp Score is the proprietary scoring framework for non-standard schedules: one overall number built from Rota Adaptation, Noise Impact, Circadian Recovery and Accumulated Sleep Debt.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/scores/" },
-  title: "The Sleyp Score: How It Works",
-  description:
-    "The Sleyp Score is the proprietary scoring framework for non-standard schedules: one overall number built from Rota Adaptation, Noise Impact, Circadian Recovery and Accumulated Sleep Debt.",
+  title: TITLE,
+  description: DESCRIPTION,
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/scores/" }),
 };
 
 const SUB_SCORES = [

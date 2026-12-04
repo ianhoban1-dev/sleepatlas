@@ -3,15 +3,20 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { SITE } from "@/lib/site";
+import { socialMetadata } from "@/lib/seo";
 
 const SUPPORT_EMAIL = "support@getsleyp.com";
 const LAST_UPDATED = "22 November 2026";
 
+const TITLE = "Privacy Policy";
+const DESCRIPTION =
+  "How Sleyp handles your data across the getsleyp.com website and the Sleyp iOS app: what we collect, why, who we share it with and your rights under UK GDPR.";
+
 export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description:
-    "How Sleyp handles your data across the getsleyp.com website and the Sleyp iOS app: what we collect, why, who we share it with and your rights under UK GDPR.",
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: "/privacy/" },
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/privacy/" }),
 };
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {

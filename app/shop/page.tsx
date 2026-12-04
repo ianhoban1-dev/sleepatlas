@@ -3,12 +3,17 @@ import { Blinds, Ear, Eye, Speaker } from "lucide-react";
 import JsonLd from "@/components/JsonLd";
 import Reveal from "@/components/Reveal";
 import { breadcrumbSchema, productSchema } from "@/lib/schema";
+import { socialMetadata } from "@/lib/seo";
+
+const TITLE = "Shift Worker Sleep Gear: Curated Marketplace";
+const DESCRIPTION =
+  "Blackout blinds, moulded earplugs, contoured sleep masks and noise machines, daytime-sleep gear curated for shift workers by someone who spent 40 years needing it to work.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/shop/" },
-  title: "Shift Worker Sleep Gear: Curated Marketplace",
-  description:
-    "Blackout blinds, moulded earplugs, contoured sleep masks and noise machines, daytime-sleep gear curated for shift workers by someone who spent 40 years needing it to work.",
+  title: TITLE,
+  description: DESCRIPTION,
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/shop/" }),
 };
 
 /**
