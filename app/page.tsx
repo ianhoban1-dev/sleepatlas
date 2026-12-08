@@ -10,7 +10,7 @@ import SessionPreview from "@/components/SessionPreview";
 import ToolBento from "@/components/ToolBento";
 import WaveLines from "@/components/WaveLines";
 import FaqList from "@/components/FaqList";
-import { faqSchema } from "@/lib/schema";
+import { faqSchema, webPageSchema } from "@/lib/schema";
 import { FOUNDER } from "@/lib/site";
 import { socialMetadata } from "@/lib/seo";
 
@@ -18,11 +18,17 @@ const TITLE = "Sleyp | Your Sleep Environment: Personalised Sleep Sounds";
 const DESCRIPTION =
   "Sleyp is a sleep sound app for people whose sleep is hard-won. Try free sounds in your browser today, with the iOS app coming soon, plus shift-work tools built on forty years of experience.";
 
+/** 1200x630 share image: shown when the homepage is shared and in its WebPage schema. */
+const HOME_IMAGE = {
+  src: "/images/sleyp-home.png",
+  alt: "Sleyp sound mixer with sliders for brown noise, rain and fan and a 45 minute fade-out timer, beside the line Sleep against the noise",
+};
+
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
   title: TITLE,
   description: DESCRIPTION,
-  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/" }),
+  ...socialMetadata({ title: TITLE, description: DESCRIPTION, path: "/", image: HOME_IMAGE }),
 };
 
 const HOME_FAQS = [
@@ -81,7 +87,12 @@ const SESSION_POINTS = [
 export default function HomePage() {
   return (
     <>
-      <JsonLd data={faqSchema(HOME_FAQS)} />
+      <JsonLd
+        data={[
+          webPageSchema({ name: TITLE, description: DESCRIPTION, path: "/", image: HOME_IMAGE }),
+          faqSchema(HOME_FAQS),
+        ]}
+      />
 
       {/* ---- Hero: the promise on the left, the product on the right ---- */}
       <section className="atmosphere relative">

@@ -113,7 +113,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             datePublished: article.datePublished,
             dateModified: article.dateModified,
             category: article.category,
-            image: article.image?.src,
+            image: article.image,
           }),
           faqSchema(article.faqs),
           breadcrumbSchema([

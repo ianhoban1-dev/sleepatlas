@@ -81,6 +81,50 @@ export function webApplicationSchema(opts: {
   };
 }
 
+/**
+ * A 1200x630 cover or share image as a schema.org ImageObject, so search
+ * engines and AI answers get the image's size and description, not just a URL.
+ */
+export function imageObject(image: { src: string; alt: string }) {
+  const url = `${SITE.url}${image.src}`;
+  return {
+    "@type": "ImageObject",
+    url,
+    contentUrl: url,
+    width: 1200,
+    height: 630,
+    caption: image.alt,
+    description: image.alt,
+  };
+}
+
+/** WebPage node for a landing page, with its share image as primaryImageOfPage. */
+export function webPageSchema(opts: {
+  name: string;
+  description: string;
+  path: string;
+  image?: { src: string; alt: string };
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${SITE.url}${opts.path}#webpage`,
+    url: `${SITE.url}${opts.path}`,
+    name: opts.name,
+    description: opts.description,
+    inLanguage: "en-GB",
+    isPartOf: { "@type": "WebSite", url: SITE.url, name: SITE.name },
+    about: { "@id": ORG_ID },
+    publisher: { "@id": ORG_ID },
+    ...(opts.image
+      ? {
+          primaryImageOfPage: imageObject(opts.image),
+          image: imageObject(opts.image),
+        }
+      : {}),
+  };
+}
+
 export function articleSchema(opts: {
   headline: string;
   description: string;
@@ -88,7 +132,8 @@ export function articleSchema(opts: {
   datePublished: string;
   dateModified?: string;
   category: string;
-  image?: string;
+  /** Cover image under /public (1200x630), output as an ImageObject. */
+  image?: { src: string; alt: string };
 }) {
   return {
     "@context": "https://schema.org",
@@ -99,7 +144,7 @@ export function articleSchema(opts: {
     datePublished: opts.datePublished,
     dateModified: opts.dateModified ?? opts.datePublished,
     articleSection: opts.category,
-    ...(opts.image ? { image: `${SITE.url}${opts.image}` } : {}),
+    ...(opts.image ? { image: imageObject(opts.image) } : {}),
     inLanguage: "en-GB",
     author: founderPerson(),
     publisher: { "@id": ORG_ID },
