@@ -56,6 +56,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-11-23",
     "readMinutes": 9,
+    "image": {
+      "src": "/images/resources/12-hour-night-shifts.png",
+      "alt": "Timeline of a 12-hour night shift, a short nap on the break and a protected daytime sleep, for the guide to surviving 12-hour night shifts"
+    },
     "quickAnswer": "To survive 12-hour night shifts, sleep before your first night, take a short nap on your break if you can, have your caffeine early and stop it about 6 hours before bed, eat light, and protect a 7-8 hour daytime sleep. HSE good practice is to limit night shifts to 8 hours and long or night shifts to 2-3 in a row, so 12-hour nights need extra care.",
     "blocks": [
       {
@@ -542,6 +546,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-11-20",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/how-long-should-a-nap-be.png",
+      "alt": "Clock face with the first 20 minutes shaded in sage, showing the 15 to 20 minute power nap recommended for night staff"
+    },
     "quickAnswer": "For a quick boost, nap for 15-20 minutes. That's the length NHS Employers recommends for night staff, and it's short enough that most people wake up sharper rather than groggy. Before your first night shift, a longer nap in the afternoon helps carry you through. Naps take the edge off sleep debt, but they don't replace a full sleep.",
     "blocks": [
       {
@@ -753,6 +761,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "noise-disturbance-defence",
     "datePublished": "2026-11-20",
     "readMinutes": 6,
+    "image": {
+      "src": "/images/resources/pink-noise-vs-white-noise.png",
+      "alt": "Two sound waves compared: a sharp, jagged white noise wave above a softer, smoother pink noise wave"
+    },
     "quickAnswer": "White noise has equal energy across all the frequencies you can hear and sounds like a hiss. Pink noise turns the high end down, so it sounds softer, more like steady rain or a waterfall. Most people find pink noise easier to sleep with; white noise covers high-pitched sounds slightly better. The deep-sleep studies used timed pink-noise bursts, not an all-night track.",
     "blocks": [
       {
@@ -948,6 +960,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-11-17",
     "readMinutes": 9,
+    "image": {
+      "src": "/images/resources/how-long-do-energy-drinks-keep-you-awake.png",
+      "alt": "Energy drink can with a lightning bolt and the label 80 mg caffeine, under a crescent moon, for the guide to how long Red Bull keeps you awake"
+    },
     "quickAnswer": "A 250 ml can of Red Bull has 80 mg of caffeine. You feel it within 15-60 minutes, and about half is still in your body around 5 hours later. So a can at 3am can still be working when you try to sleep at 9am. On nights, have your last energy drink at least 6 hours before bed.",
     "blocks": [
       {
@@ -1202,6 +1218,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "noise-disturbance-defence",
     "datePublished": "2026-11-14",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/hear-alarm-with-earplugs-or-noise-cancelling.png",
+      "alt": "Ringing alarm clock with sound waves on both sides, for the guide to hearing your alarm with earplugs or noise-cancelling headphones in"
+    },
     "quickAnswer": "Most people still hear a loud phone alarm through foam or silicone earplugs, but it's quieter and easier to sleep through. Noise-cancelling headphones mostly cut steady low sounds, so a high-pitched alarm usually gets through. For a night shift, don't rely on one alarm: use a vibrating alarm or an alarm in your sleep buds, plus a backup.",
     "blocks": [
       {
@@ -1375,6 +1395,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-11-14",
     "readMinutes": 7,
+    "image": {
+      "src": "/images/resources/is-5-hours-of-sleep-enough.png",
+      "alt": "Clock face with five hours of sleep shaded in sage and the missing two hours in sand, beside the title Is 5 hours of sleep enough?"
+    },
     "quickAnswer": "Five hours isn't enough for most adults, even if you feel you cope. HSE says most adults need 7-8 hours. In a controlled study, a working week of 5-hour nights changed how the body handled sugar, and a weekend lie-in didn't undo it. One short night is survivable; a run of them builds sleep debt.",
     "blocks": [
       {
@@ -1566,6 +1590,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "rotating-rotas",
     "datePublished": "2026-10-24",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/why-am-i-always-tired.png",
+      "alt": "Checklist of causes of constant tiredness for shift workers: sleep length, body clock, caffeine timing, a dark quiet room and seeing your GP"
+    },
     "quickAnswer": "If you work shifts and feel tired all the time, the cause is usually a mix of short daytime sleep, a body clock that never settles, caffeine and alcohol at the wrong times, and a bedroom that is too bright or noisy. Work through the 8-point checklist below. If tiredness lasts for weeks despite good sleep, see your GP.",
     "blocks": [
       {
@@ -1762,6 +1790,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "rotating-rotas",
     "datePublished": "2026-10-23",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/can-you-catch-up-on-sleep.png",
+      "alt": "Bar chart of a week of short sleeps below the 7 to 8 hour line, followed by two long weekend lie-ins, illustrating sleep debt"
+    },
     "quickAnswer": "You can recover some lost sleep, but only partly. One long lie-in on your days off does not cancel a week of short sleep. In a 2019 University of Colorado Boulder study, people who slept in at the weekend after 5-hour nights still showed the same effects once short sleep returned. Regular sleep, short naps and a steady wake time work better.",
     "blocks": [
       {
@@ -2004,6 +2036,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "rotating-rotas",
     "datePublished": "2026-10-23",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/how-to-fix-sleep-schedule-after-nights.png",
+      "alt": "Row of night shift tiles with moons, an arrow tile, then day tiles with suns, showing the switch back to days after a block of nights"
+    },
     "quickAnswer": "To fix your sleep schedule after a block of nights, take a short sleep of three to four hours after your last shift rather than a full day in bed, get outside in daylight that afternoon, stay up until a normal bedtime and keep caffeine early. Expect a day or two of feeling jet-lagged while your body clock catches up.",
     "blocks": [
       {
@@ -2211,6 +2247,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "rotating-rotas",
     "datePublished": "2026-10-22",
     "readMinutes": 10,
+    "image": {
+      "src": "/images/resources/continental-shift-pattern.png",
+      "alt": "Rota grid of a continental 2-2-3 shift pattern, with day shifts, night shifts and rest days rotating across four crews"
+    },
     "quickAnswer": "A continental shift pattern is a fast-rotating rota that gives 24/7 cover with four crews. The most common UK version is 12-hour shifts on a 2-2-3 cycle: two on, two off, three on, then the mirror image. Nights come in short runs of two or three, which matches HSE good practice, but the regular switches between days and nights test your body clock.",
     "blocks": [
       {
@@ -2558,6 +2598,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "4-on-4-off-survival",
     "datePublished": "2026-10-20",
     "readMinutes": 9,
+    "image": {
+      "src": "/images/resources/4-on-4-off-shift-pattern.png",
+      "alt": "Rota grid of a 4 on 4 off shift pattern: four day shifts, four rest days, four night shifts and four rest days"
+    },
     "quickAnswer": "A 4 on 4 off shift pattern is four 12-hour shifts followed by four days off, which averages 42 hours a week. You get long breaks, but HSE guidance suggests limiting 12-hour night shifts to two or three in a row, so four nights back to back needs a proper sleep plan for the block and the switch back.",
     "blocks": [
       {
@@ -2860,6 +2904,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "rotating-rotas",
     "datePublished": "2026-10-19",
     "readMinutes": 10,
+    "image": {
+      "src": "/images/resources/shift-patterns-explained.png",
+      "alt": "Rota grid comparing common shift patterns, including 4 on 4 off, continental, rotating and permanent nights"
+    },
     "quickAnswer": "The most common UK shift patterns are 4 on 4 off (four 12-hour shifts, then four days off), continental (a fast-rotating pattern of short runs of days and nights) and weekly rotating earlies, lates and nights. HSE good practice favours forward rotation, shifts of no more than 12 hours and short runs of nights.",
     "blocks": [
       {
@@ -3163,6 +3211,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-10-18",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/microsleep-driving-after-night-shift.png",
+      "alt": "Road stretching towards a low morning sun with the label 5 seconds is about 130 metres, for the guide to microsleep on the drive home after a night shift"
+    },
     "quickAnswer": "A microsleep is a lapse of a few seconds when your brain briefly falls asleep, often with your eyes open. The drive home after nights is when they strike most: RoSPA says shift workers are about twice as likely to fall asleep at the wheel. If you feel drowsy, stop somewhere safe and nap for 15-20 minutes.",
     "blocks": [
       {
@@ -3401,6 +3453,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-10-17",
     "readMinutes": 6,
+    "image": {
+      "src": "/images/resources/military-sleep-method.png",
+      "alt": "Stopwatch with two minutes shaded in sage, for the guide to the two-minute military sleep method after a night shift"
+    },
     "quickAnswer": "The military sleep method is a two-minute routine: relax your face, drop your shoulders and arms, breathe out slowly, let your legs go heavy, then clear your mind for 10 seconds. It comes from Bud Winter's book Relax and Win. The famous \"96% asleep in two minutes\" figure is the book's claim, not a scientific trial.",
     "blocks": [
       {
@@ -3581,6 +3637,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-10-17",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/how-long-does-caffeine-last.png",
+      "alt": "Curve of caffeine leaving the body, with about half still left around 5 hours after a drink, for the caffeine cut-off guide for night shifts"
+    },
     "quickAnswer": "Caffeine's half-life is about 4 to 6 hours for most adults, but it can range from 2 to 12 hours. In one sleep study, caffeine taken 6 hours before bed still cut sleep by more than an hour. On nights, have your last caffeine at least 6 hours before your daytime bedtime: around 3am for a 9am bed.",
     "blocks": [
       {
@@ -3821,6 +3881,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "night-shift-nutrition",
     "datePublished": "2026-10-16",
     "readMinutes": 9,
+    "image": {
+      "src": "/images/resources/what-to-eat-on-night-shift.png",
+      "alt": "Plate divided into balanced portions with a knife and fork under a crescent moon, for the guide to what to eat on a night shift"
+    },
     "quickAnswer": "On a night shift, eat your main meal before you start, have light snacks rather than a heavy meal between midnight and 6am, and keep water nearby. A 2022 study of simulated night work found people who ate at night had 26% more depression-like mood, while those who ate only in the daytime showed no change.",
     "blocks": [
       {
@@ -4050,6 +4114,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "night-shift-nutrition",
     "datePublished": "2026-10-14",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/how-to-stay-awake-on-night-shift.png",
+      "alt": "Steaming mug under a crescent moon, for the guide to staying awake on a night shift without wrecking your sleep"
+    },
     "quickAnswer": "To stay awake on a night shift, take a 15-20 minute nap before or during the shift if you can, have your caffeine early rather than late, keep the lights bright, eat light, and keep moving through the early hours. In a NASA study, pilots who took a planned nap were up to 54% more alert.",
     "blocks": [
       {
@@ -4261,6 +4329,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-10-13",
     "readMinutes": 16,
+    "image": {
+      "src": "/images/resources/night-shift-survival-guide.png",
+      "alt": "Crescent moon in a starry night sky with the words 40 years of nights, for the complete night shift survival guide"
+    },
     "quickAnswer": "Surviving night shifts comes down to five things: a short sleep before your first night, early caffeine and a planned break during the shift, light meals, a safe drive home, and a dark, quiet bedroom for daytime sleep. More than 3 million UK employees work nights, and the same basics work for every one of them.",
     "blocks": [
       {
@@ -4982,6 +5054,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-10-14",
     "readMinutes": 7,
+    "image": {
+      "src": "/images/resources/how-much-deep-sleep-do-you-need.png",
+      "alt": "Sleep stage chart showing awake, REM, light and deep sleep, with most deep sleep in the first hours"
+    },
     "quickAnswer": "Most adults spend 10-20% of their sleep in deep sleep, roughly 42-84 minutes in a 7-hour sleep. Most of it comes in the first part of your sleep, whatever time of day that is. For night workers, that means protecting the first few hours after you get into bed from noise, light and the after-shift drink.",
     "blocks": [
       {
@@ -5208,6 +5284,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-10-13",
     "readMinutes": 6,
+    "image": {
+      "src": "/images/resources/ideal-bedroom-temperature-for-sleep.png",
+      "alt": "Thermometer marked 16 to 18 degrees Celsius beside a warm sun, for the guide to the ideal bedroom temperature for sleep"
+    },
     "quickAnswer": "The ideal bedroom temperature for sleep is around 16-18C, according to The Sleep Charity, and above 24C sleep tends to become restless. Day sleepers have it harder because we go to bed just as the house starts warming up. Shut the blinds on sunny windows early, run a fan, and switch to a low-tog duvet or a cotton sheet.",
     "blocks": [
       {
@@ -5627,6 +5707,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-10-11",
     "readMinutes": 8,
+    "image": {
+      "src": "/images/resources/blackout-blinds-vs-curtains.png",
+      "alt": "Window with a dark blackout blind next to a window with curtains letting light leak at the top and sides"
+    },
     "quickAnswer": "For daytime sleep, a blackout blind fitted inside the window recess blocks more light than curtains, which leak at the top and sides. The best setup is both: a blackout blind with blackout curtains over it, or a blind with side channels. A 2022 study found that even moderate room light during sleep raised heart rate.",
     "blocks": [
       {
@@ -5859,6 +5943,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "daytime-sleep-optimisation",
     "datePublished": "2026-10-10",
     "readMinutes": 14,
+    "image": {
+      "src": "/images/resources/how-to-sleep-during-the-day.png",
+      "alt": "Bed with a pillow and duvet and floating Zs under a bright daytime sun, for the complete guide to sleeping during the day"
+    },
     "quickAnswer": "To sleep well during the day after a night shift, go to bed as soon as you get home, make the room fully dark, cool and quiet, block sudden noise with earplugs and a steady masking sound, stop caffeine at least six hours before bed, and protect a 7-8 hour sleep window every day.",
     "blocks": [
       {
@@ -6253,6 +6341,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "noise-disturbance-defence",
     "datePublished": "2026-10-09",
     "readMinutes": 9,
+    "image": {
+      "src": "/images/resources/white-noise-app-for-day-sleepers.png",
+      "alt": "Phone showing a play button, a white noise wave and a volume slider, for the guide to free white noise apps for day sleepers"
+    },
     "quickAnswer": "The best white noise app for daytime sleep gives you brown and pink noise as well as white, a long or unlimited timer, layers you can mix, and no ads breaking the sound. Night workers should also look for a gentle fade-in wake-up, so you don't jolt awake before your next shift.",
     "blocks": [
       {
@@ -6779,6 +6871,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "noise-disturbance-defence",
     "datePublished": "2026-10-04",
     "readMinutes": 10,
+    "image": {
+      "src": "/images/resources/noisy-neighbours-daytime-sleep.png",
+      "alt": "Two terraced houses, one sending sound waves through the wall and one with a moon and Zs, for the guide to noisy neighbours and daytime sleep"
+    },
     "quickAnswer": "UK councils can investigate noise as a statutory nuisance at any time of day, but the special night-noise rules only cover 11pm to 7am, which isn't when you sleep. Start by telling your neighbours your sleep hours, as the HSE advises, then soundproof and mask your bedroom before you take it to the council.",
     "blocks": [
       {
@@ -7412,6 +7508,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "noise-disturbance-defence",
     "datePublished": "2026-10-04",
     "readMinutes": 10,
+    "image": {
+      "src": "/images/resources/earplugs-for-sleeping.png",
+      "alt": "Two foam earplugs with the words roll, insert, hold, for the complete guide to sleeping with earplugs"
+    },
     "quickAnswer": "Earplugs are the cheapest way to cut daytime noise when you sleep after a night shift. Check the SNR rating on the pack (Loop Dream, for example, is rated 27 dB) and fit them properly. WHO recommends under 30 dB in a bedroom at night, so on the loudest days combine earplugs with a masking sound.",
     "blocks": [
       {
@@ -7757,6 +7857,10 @@ export const ARTICLES: Article[] = [
     categorySlug: "noise-disturbance-defence",
     datePublished: "2026-09-30",
     readMinutes: 8,
+    image: {
+      src: "/images/resources/fan-noise-for-sleeping.png",
+      alt: "Desk fan with three sage blades and moving air, for the guide to why night workers sleep with fan noise",
+    },
     quickAnswer: "Fan noise helps you sleep because it is a steady, broadband sound that covers sudden noises such as voices, traffic and a lawnmower. A fan also cools the room, which matters when you sleep through the warmest part of the day. For the sound without the draught or running cost, a fan-hum recording does the same masking job.",
     blocks: [
       {
@@ -8002,6 +8106,10 @@ export const ARTICLES: Article[] = [
     categorySlug: "noise-disturbance-defence",
     datePublished: "2026-09-29",
     readMinutes: 5,
+    image: {
+      src: "/images/resources/red-noise.png",
+      alt: "Sound spectrum with tall bars at low pitch falling away at high pitch, showing that red noise is the same as brown noise",
+    },
     quickAnswer:
       "Red noise is another name for brown noise, also called Brownian noise: a steady sound whose power drops as the pitch rises, so the deep, low tones are loudest. It sounds like a deep rumble, such as thunder, a waterfall or heavy rain. For day sleepers it's a strong masker for traffic and drilling, but the research is still thin.",
     blocks: [
@@ -8114,6 +8222,10 @@ export const ARTICLES: Article[] = [
     categorySlug: "noise-disturbance-defence",
     datePublished: "2026-09-29",
     readMinutes: 6,
+    image: {
+      src: "/images/resources/green-noise.png",
+      alt: "Sound spectrum with the tallest bars in the middle frequencies, showing green noise centred on mid pitch",
+    },
     quickAnswer:
       "Green noise is a nickname for steady sound centred on the middle frequencies, often described as the hum of nature, like a stream or distant surf. There is very little sleep research behind it. Some people find it softer than white noise, so treat it as one option in your masking mix, not a proven sleep aid.",
     blocks: [
@@ -8226,6 +8338,10 @@ export const ARTICLES: Article[] = [
     categorySlug: "noise-disturbance-defence",
     datePublished: "2026-09-27",
     readMinutes: 8,
+    image: {
+      src: "/images/resources/rain-sounds-for-sleeping.png",
+      alt: "Cloud with falling rain drops and the words steady, calming, for the guide to rain sounds for sleeping",
+    },
     quickAnswer:
       "Rain sounds help many people sleep because they are steady, predictable and non-threatening, and they cover the sudden noises that jolt you awake.",
     blocks: [
@@ -8365,6 +8481,10 @@ export const ARTICLES: Article[] = [
     categorySlug: "noise-disturbance-defence",
     datePublished: "2026-09-26",
     readMinutes: 7,
+    image: {
+      src: "/images/resources/pink-noise-for-sleep.png",
+      alt: "Sound spectrum with bars gently falling from low to high pitch, showing the balanced sound of pink noise",
+    },
     quickAnswer:
       "Pink noise is a balanced, gentle sound with more of its energy in the lower frequencies, so it sounds softer than white noise, like steady rain or wind in the trees. The studies that linked it to deeper sleep used short bursts timed to brain waves, not an all-night track. As steady background sound, it's a gentle masker for lighter daytime noise.",
     blocks: [
@@ -8484,6 +8604,10 @@ export const ARTICLES: Article[] = [
     "categorySlug": "noise-disturbance-defence",
     "datePublished": "2026-09-26",
     "readMinutes": 11,
+    "image": {
+      "src": "/images/resources/brown-noise-for-sleep.png",
+      "alt": "Three sound waves compared: jagged white noise, softer pink noise and deep, rolling brown noise highlighted"
+    },
     "quickAnswer": "Brown noise is a deep, steady rumble in which the low frequencies are loudest, like heavy rain on a roof or a distant waterfall. Many day sleepers prefer it to white noise because it smothers traffic, voices and building work without the hiss. The research on brown noise itself is still thin, so treat it as a practical masking tool rather than a cure.",
     "blocks": [
       {
@@ -8750,6 +8874,10 @@ export const ARTICLES: Article[] = [
     categorySlug: "daytime-sleep-optimisation",
     datePublished: "2026-07-05",
     readMinutes: 7,
+    image: {
+      src: "/images/resources/how-to-sleep-after-a-prison-night-shift.png",
+      alt: "Prison cell door with a barred window showing the moon and a set of keys, for the guide to sleeping after a prison night shift",
+    },
     quickAnswer:
       "To sleep after a prison night shift: burn off the adrenaline with a wind-down ritual before you leave the gate, block all morning light on the drive home, eat something light and warm, and be in a blacked-out, sound-masked room within 90 minutes of clocking off, phone outside the door.",
     blocks: [
@@ -8833,6 +8961,10 @@ export const ARTICLES: Article[] = [
     categorySlug: "daytime-sleep-optimisation",
     datePublished: "2026-07-05",
     readMinutes: 6,
+    image: {
+      src: "/images/resources/best-blackout-strategies-for-daytime-sleep.png",
+      alt: "Ranked list of blackout strategies for daytime sleep: side-channel blinds, a door draught-excluder, a contoured sleep mask, then curtains alone",
+    },
     quickAnswer:
       "The best blackout setup for daytime sleep is side-channel blackout blinds (blinds running in tracks that seal the window edges) combined with a door draught-excluder, costing from around £60 per window. Curtains alone fail because light leaks around edges, not through fabric; a contoured sleep mask is the best budget alternative.",
     blocks: [
@@ -8909,6 +9041,10 @@ export const ARTICLES: Article[] = [
     categorySlug: "noise-disturbance-defence",
     datePublished: "2026-07-05",
     readMinutes: 6,
+    image: {
+      src: "/images/resources/brown-noise-vs-white-noise-for-daytime-disturbances.png",
+      alt: "Two sound waves compared: jagged white noise above deep, rolling brown noise, for blocking daytime street noise",
+    },
     quickAnswer:
       "For daytime sleep, brown noise is usually better than white noise: its energy sits in the same low frequencies as traffic rumble, engines and neighbour thuds, so it masks them at a comfortable volume. White noise is better against high-pitched sounds like birdsong and alarms, while pink noise is the best all-rounder against voices.",
     blocks: [

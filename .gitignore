@@ -10,3 +10,6 @@ next-env.d.ts
 # brand asset zip (duplicates FIELD-Brand/)
 FIELD-Brand-Assets.zip
 *.bundle
+
+# python bytecode (scripts/covers)
+__pycache__/
